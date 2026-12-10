@@ -1,6 +1,8 @@
-# IIT Delhi · ICTD 2026
+# ICTD 2026 · Deepak Singh’s submissions
 
-Project materials, paper presentations, and critiques by Deepak Singh for ICTD at IIT Delhi (2026). This archive is intended to help future students understand one project’s progression, methods, and implementation. It is a student resource, not an official course website or a complete syllabus. Follow your current instructor’s assignment and collaboration rules.
+My submissions for ICTD at IIT Delhi (2026): the position paper, presentations, final project report, and supporting analysis and code. Shared to help future students follow the development of my last-mile connectivity project.
+
+For **official course materials**, visit the [ICTD 2026 course website](https://act4d.iitd.ac.in/ictd-2026/index.html). This repository contains my own submissions and project work. Follow the instructor’s current assignment and collaboration requirements.
 
 ## What to expect from the course
 
@@ -8,29 +10,29 @@ Based on the 2026 offering, ICTD is heavily presentation-oriented: almost every 
 
 The **position paper is the submitted assignment**. It sets out the problem you intend to solve during the semester, why that problem matters, and your proposed direction. It is tied to your semester project. Here, that problem concerns rural and last-mile connectivity and whether critical digital public services remain usable under poor network conditions.
 
-For future students, prepare for repeated presentations and revisions as well as implementation and the final report. Use these materials as examples of the process, and confirm the current requirements with the instructor because the format may change between offerings.
+For future students, prepare for repeated presentations and revisions as well as implementation and the final report. Use my submissions as examples of the process, and confirm the current requirements with the instructor because the format may change between offerings.
 
 ## Start here
 
 The project **How Poor Can the Network Be Before Digital Government Stops Working?** studies how constrained connectivity affects access to digital public services in India. It combines M-Lab network measurements with controlled browser and Android workflow experiments.
 
-1. Read [Stage I](materials/project/presentations/stage-1.pdf), [Stage II](materials/project/presentations/stage-2.pdf), and [Stage III](materials/project/presentations/stage-3.pdf) to follow the project’s development.
-2. Read the [final report](materials/project/reports/final-report.pdf) and [final presentation](materials/project/presentations/final-presentation.pdf) for the final study and its interpretation.
+1. Read [Stage I](submissions/project/presentations/stage-1.pdf), [Stage II](submissions/project/presentations/stage-2.pdf), and [Stage III](submissions/project/presentations/stage-3.pdf) to follow the project’s development.
+2. Read the [final report](submissions/project/reports/final-report.pdf) and [final presentation](submissions/project/presentations/final-presentation.pdf) for the final study and its interpretation.
 3. Use the [M-Lab analysis guide](mlab-network-analysis/README.md) to explore the data cleaning and network-condition analysis.
 4. Use the separate [Government Portal Network Study repository](https://github.com/Deepak91168/gov-portal-network-study) for browser workflows, Android experiments, Mahimahi configuration, tests, and detailed experiment commands.
 
-## Course material
+## My submissions
 
-| Material | Description |
+| Submission | Description |
 | --- | --- |
-| [Position paper](materials/assignment/position-paper.pdf) | Submitted assignment defining the problem to address over the semester |
-| [Devil’s advocate](materials/presentations/devils-advocate.pdf) | Presentation critiquing prompt-to-SQL injection research and defenses |
-| [Mahimahi paper presentation](materials/presentations/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
-| [Stage I](materials/project/presentations/stage-1.pdf) | Initial project presentation |
-| [Stage II](materials/project/presentations/stage-2.pdf) | Intermediate project presentation |
-| [Stage III](materials/project/presentations/stage-3.pdf) | Later project presentation |
-| [Final presentation](materials/project/presentations/final-presentation.pdf) | Final project slides |
-| [Final report](materials/project/reports/final-report.pdf) | Full project report |
+| [Position paper](submissions/assignment/position-paper.pdf) | Submitted assignment defining the problem to address over the semester |
+| [Devil’s advocate](submissions/presentations/devils-advocate.pdf) | Presentation critiquing prompt-to-SQL injection research and defenses |
+| [Mahimahi paper presentation](submissions/presentations/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
+| [Stage I](submissions/project/presentations/stage-1.pdf) | Initial project presentation |
+| [Stage II](submissions/project/presentations/stage-2.pdf) | Intermediate project presentation |
+| [Stage III](submissions/project/presentations/stage-3.pdf) | Later project presentation |
+| [Final presentation](submissions/project/presentations/final-presentation.pdf) | Final project slides |
+| [Final report](submissions/project/reports/final-report.pdf) | Full project report |
 
 ## Course components and evaluation
 
@@ -46,7 +48,7 @@ IITD-ICTD-2026/
 ├── CONTRIBUTING.md
 ├── docs/
 │   └── COURSE_EVALUATION.md       Component scores and project feedback
-├── materials/
+├── submissions/
 │   ├── assignment/               Position paper
 │   ├── presentations/            Mahimahi and devil’s advocate slides
 │   └── project/

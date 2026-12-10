@@ -17,7 +17,7 @@ See the [cleaning methodology](docs/MLAB_140_DAY_DATA_CLEANING_AND_OUTLIER_METHO
 
 ## Setup
 
-From the course repository root, enter this directory first:
+From the submissions repository root, enter this directory first:
 
 ```bash
 cd mlab-network-analysis
