@@ -15,8 +15,8 @@ The following scores are transcribed from the individual-marks email. The email 
 | Implementation | 10 | [Portal experiment code](https://github.com/Deepak91168/gov-portal-network-study), [M-Lab analysis](../mlab-network-analysis/README.md) |
 | Final presentation | 10 | [Final slides](../materials/project/presentations/final-presentation.pdf) |
 | Final report | 60 | [Final report](../materials/project/reports/final-report.pdf); detailed rubric below |
-| Paper presentation | 10 | [Mahimahi presentation](../materials/paper-discussions/mahimahi-paper-presentation.pdf) |
-| Devil’s advocate | 9 | [Paper critique](../materials/paper-discussions/devils-advocate.pdf) |
+| Paper presentation | 10 | [Mahimahi presentation](../materials/paper-presentations-and-critiques/mahimahi-paper-presentation.pdf) |
+| Devil’s advocate | 9 | [Paper critique](../materials/paper-presentations-and-critiques/devils-advocate.pdf) |
 | Attendance pre-mid (7) | 7 | No separate artifact |
 | Attendance post-mid (8) | 6 | No separate artifact |
 | Papers reviewed | 7 | No separate artifact included |
