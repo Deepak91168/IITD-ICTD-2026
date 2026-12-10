@@ -10,13 +10,13 @@ The following scores are transcribed from the individual-marks email. The email 
 
 | Component (email label) | Awarded score | Related material |
 | --- | ---: | --- |
-| Problem discovery | 10 | [Stage I](../materials/project/presentations/stage-1.pdf), [position paper](../materials/project/reports/position-paper.pdf) |
+| Problem discovery | 10 | [Stage I](../materials/project/presentations/stage-1.pdf), [position paper](../materials/assignment/position-paper.pdf) |
 | Methodology | 11 | [Stage II](../materials/project/presentations/stage-2.pdf), [Stage III](../materials/project/presentations/stage-3.pdf) |
 | Implementation | 10 | [Portal experiment code](https://github.com/Deepak91168/gov-portal-network-study), [M-Lab analysis](../mlab-network-analysis/README.md) |
 | Final presentation | 10 | [Final slides](../materials/project/presentations/final-presentation.pdf) |
 | Final report | 60 | [Final report](../materials/project/reports/final-report.pdf); detailed rubric below |
-| Paper presentation | 10 | [Mahimahi presentation](../materials/paper-presentations-and-critiques/mahimahi-paper-presentation.pdf) |
-| Devil’s advocate | 9 | [Paper critique](../materials/paper-presentations-and-critiques/devils-advocate.pdf) |
+| Paper presentation | 10 | [Mahimahi presentation](../materials/presentations/mahimahi-paper-presentation.pdf) |
+| Devil’s advocate | 9 | [Paper critique](../materials/presentations/devils-advocate.pdf) |
 | Attendance pre-mid (7) | 7 | No separate artifact |
 | Attendance post-mid (8) | 6 | No separate artifact |
 | Papers reviewed | 7 | No separate artifact included |
