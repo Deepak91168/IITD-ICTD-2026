@@ -6,23 +6,23 @@ Coursework, presentations, and research materials by Deepak Singh for ICTD at II
 
 The project **How Poor Can the Network Be Before Digital Government Stops Working?** studies how constrained connectivity affects access to digital public services in India. It combines M-Lab network measurements with controlled browser and Android workflow experiments.
 
-1. Read [Stage I](Stage%20I.pdf), [Stage II](Stage%20II.pdf), and [Stage III](Stage_III.pdf) to follow the project’s development.
-2. Read the [final report](Final_Project_Report.pdf) and [final presentation](Final%20Presentation.pdf) for the final study and its interpretation.
-3. Use the [M-Lab analysis guide](dataset/README.md) to explore the data cleaning and network-condition analysis.
+1. Read [Stage I](materials/project/presentations/stage-1.pdf), [Stage II](materials/project/presentations/stage-2.pdf), and [Stage III](materials/project/presentations/stage-3.pdf) to follow the project’s development.
+2. Read the [final report](materials/project/reports/final-report.pdf) and [final presentation](materials/project/presentations/final-presentation.pdf) for the final study and its interpretation.
+3. Use the [M-Lab analysis guide](mlab-network-analysis/README.md) to explore the data cleaning and network-condition analysis.
 4. Use the separate [Government Portal Network Study repository](https://github.com/Deepak91168/gov-portal-network-study) for browser workflows, Android experiments, Mahimahi configuration, tests, and detailed experiment commands.
 
 ## Course material
 
 | Material | Description |
 | --- | --- |
-| [Position paper](Assignment_Position_paper.pdf) | Project motivation and research position |
-| [Devil’s advocate](Devil_Advocate.pdf) | Critique of prompt-to-SQL injection research and defenses |
-| [Mahimahi paper presentation](Paper_Presentation_Mahimahi.pdf) | Presentation on accurate HTTP record and replay |
-| [Stage I](Stage%20I.pdf) | Initial project presentation |
-| [Stage II](Stage%20II.pdf) | Intermediate project presentation |
-| [Stage III](Stage_III.pdf) | Later project presentation |
-| [Final presentation](Final%20Presentation.pdf) | Final project slides |
-| [Final report](Final_Project_Report.pdf) | Full project report |
+| [Position paper](materials/coursework/position-paper.pdf) | Project motivation and research position |
+| [Devil’s advocate](materials/coursework/devils-advocate.pdf) | Critique of prompt-to-SQL injection research and defenses |
+| [Mahimahi paper presentation](materials/coursework/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
+| [Stage I](materials/project/presentations/stage-1.pdf) | Initial project presentation |
+| [Stage II](materials/project/presentations/stage-2.pdf) | Intermediate project presentation |
+| [Stage III](materials/project/presentations/stage-3.pdf) | Later project presentation |
+| [Final presentation](materials/project/presentations/final-presentation.pdf) | Final project slides |
+| [Final report](materials/project/reports/final-report.pdf) | Full project report |
 
 ## Course components and evaluation
 
@@ -33,16 +33,21 @@ The final-part evaluation recorded **60 points across six criteria**. The instru
 ## Repository layout
 
 ```text
-ICTD-2026/
+IITD-ICTD-2026/
 ├── README.md
 ├── CONTRIBUTING.md
-├── docs/COURSE_EVALUATION.md  Own component scores and instructor feedback
-├── *.pdf                     Course submissions and project presentations
-└── dataset/                  M-Lab analysis project
+├── docs/
+│   └── COURSE_EVALUATION.md       Component scores and project feedback
+├── materials/
+│   ├── coursework/               Position paper, critique, paper presentation
+│   └── project/
+│       ├── presentations/        Stage 1–3 and final slides
+│       └── reports/              Final project report
+└── mlab-network-analysis/
     ├── README.md
-    ├── docs/                 Detailed cleaning methodology
-    ├── mlab_analysis/        Notebooks, percentile script, dependencies
-    └── mlab_data/README.md   Data sources, expected layout and coverage
+    ├── docs/                     Cleaning methodology
+    ├── mlab_analysis/            Analysis notebooks and percentile script
+    └── mlab_data/README.md        Public sources and input layout
 ```
 
 The local `gov-portal-network-study/` checkout is excluded here because its code is published independently. Clone it separately when needed:
@@ -58,13 +63,13 @@ git clone https://github.com/Deepak91168/gov-portal-network-study.git
 Use Python 3.10 or newer. Work from the analysis directory so notebook-relative paths resolve correctly:
 
 ```bash
-cd dataset
+cd mlab-network-analysis
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r mlab_analysis/requirements.txt
 ```
 
-Obtain data using the [M-Lab data catalog](https://www.measurementlab.net/data/) and [BigQuery QuickStart](https://www.measurementlab.net/data/docs/bq/quickstart/). See [the dataset guide](dataset/mlab_data/README.md) for the expected CSV schema, dated directories, and limitations of reproducing the original extract. Raw public datasets are deliberately not re-uploaded.
+Obtain data using the [M-Lab data catalog](https://www.measurementlab.net/data/) and [BigQuery QuickStart](https://www.measurementlab.net/data/docs/bq/quickstart/). See [the dataset guide](mlab-network-analysis/mlab_data/README.md) for the expected CSV schema, dated directories, and limitations of reproducing the original extract. Raw public datasets are deliberately not re-uploaded.
 
 Select this virtual environment as the notebook kernel. Run `mlab_analysis/outlier.ipynb` first, then `mlab_analysis/main.ipynb`. Optional `clustering.ipynb` and `gmm.ipynb` explore network profiles. Generate percentile tables after cleaning:
 
@@ -72,7 +77,7 @@ Select this virtual environment as the notebook kernel. Run `mlab_analysis/outli
 python -m mlab_analysis.percentile_summary
 ```
 
-Generated files go under `dataset/outputs/` and remain local. The [analysis README](dataset/mlab_analysis/README.md) and [cleaning methodology](dataset/docs/MLAB_140_DAY_DATA_CLEANING_AND_OUTLIER_METHOD.md) explain the choices and output formats. Earlier-period clustering results and combined-period cleaning are distinct analyses; consult those guides before comparing them.
+Generated files go under `mlab-network-analysis/outputs/` and remain local. The [analysis README](mlab-network-analysis/mlab_analysis/README.md) and [cleaning methodology](mlab-network-analysis/docs/MLAB_140_DAY_DATA_CLEANING_AND_OUTLIER_METHOD.md) explain the choices and output formats. Earlier-period clustering results and combined-period cleaning are distinct analyses; consult those guides before comparing them.
 
 ## Experiments and results
 

@@ -25,12 +25,12 @@ __pycache__/
 *.swp
 
 # Downloaded data and generated analysis (keep documentation)
-/dataset/mlab_data/*
-!/dataset/mlab_data/README.md
-/dataset/outputs/
-/dataset/input.csv
-/dataset/main.ipynb
-/dataset/ndt_india_cdf_histograms.png
-/dataset/slides/
+/mlab-network-analysis/mlab_data/*
+!/mlab-network-analysis/mlab_data/README.md
+/mlab-network-analysis/outputs/
+/mlab-network-analysis/input.csv
+/mlab-network-analysis/main.ipynb
+/mlab-network-analysis/ndt_india_cdf_histograms.png
+/mlab-network-analysis/slides/
 *.zip
 *.log

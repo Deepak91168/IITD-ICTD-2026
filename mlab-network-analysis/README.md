@@ -1,11 +1,17 @@
 # M-Lab network analysis
 
-Source repository for the M-Lab analysis notebooks and percentile script. Raw datasets and
+M-Lab network measurement analysis for the [ICTD 2026 project](../README.md), including data cleaning, exploratory plots, clustering, and percentile summaries. Raw datasets and
 generated analysis outputs are intentionally excluded from Git; obtain the inputs from the public sources documented in [`mlab_data/README.md`](mlab_data/README.md).
 
 ## Setup
 
-From the project directory:
+From the course repository root, enter this directory first:
+
+```bash
+cd mlab-network-analysis
+```
+
+Then create a local environment:
 
 ```bash
 python3 -m venv .venv

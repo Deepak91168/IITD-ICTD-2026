@@ -10,13 +10,13 @@ The following scores are transcribed from the individual-marks email. The email 
 
 | Component (email label) | Awarded score | Related material |
 | --- | ---: | --- |
-| Problem discovery | 10 | [Stage I](../Stage%20I.pdf), [position paper](../Assignment_Position_paper.pdf) |
-| Methodology | 11 | [Stage II](../Stage%20II.pdf), [Stage III](../Stage_III.pdf) |
-| Implementation | 10 | [Portal experiment code](https://github.com/Deepak91168/gov-portal-network-study), [M-Lab analysis](../dataset/README.md) |
-| Final presentation | 10 | [Final slides](../Final%20Presentation.pdf) |
-| Final report | 60 | [Final report](../Final_Project_Report.pdf); detailed rubric below |
-| Paper presentation | 10 | [Mahimahi presentation](../Paper_Presentation_Mahimahi.pdf) |
-| Devil’s advocate | 9 | [Paper critique](../Devil_Advocate.pdf) |
+| Problem discovery | 10 | [Stage I](../materials/project/presentations/stage-1.pdf), [position paper](../materials/coursework/position-paper.pdf) |
+| Methodology | 11 | [Stage II](../materials/project/presentations/stage-2.pdf), [Stage III](../materials/project/presentations/stage-3.pdf) |
+| Implementation | 10 | [Portal experiment code](https://github.com/Deepak91168/gov-portal-network-study), [M-Lab analysis](../mlab-network-analysis/README.md) |
+| Final presentation | 10 | [Final slides](../materials/project/presentations/final-presentation.pdf) |
+| Final report | 60 | [Final report](../materials/project/reports/final-report.pdf); detailed rubric below |
+| Paper presentation | 10 | [Mahimahi presentation](../materials/coursework/mahimahi-paper-presentation.pdf) |
+| Devil’s advocate | 9 | [Paper critique](../materials/coursework/devils-advocate.pdf) |
 | Attendance pre-mid (7) | 7 | No separate artifact |
 | Attendance post-mid (8) | 6 | No separate artifact |
 | Papers reviewed | 7 | No separate artifact included |
