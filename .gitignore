@@ -1,0 +1,36 @@
+# Portal implementation is maintained in its own repository.
+/gov-portal-network-study/
+
+# Preserve the former dataset repository history locally.
+/.local-git-history/
+
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.matplotlib/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.claude/
+.codex/
+.aws/
+.vscode/
+.DS_Store
+*.swp
+
+# Downloaded data and generated analysis (keep documentation)
+/dataset/mlab_data/*
+!/dataset/mlab_data/README.md
+/dataset/outputs/
+/dataset/input.csv
+/dataset/main.ipynb
+/dataset/ndt_india_cdf_histograms.png
+/dataset/slides/
+*.zip
+*.log
