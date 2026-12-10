@@ -2,6 +2,14 @@
 
 Project materials, paper presentations, and critiques by Deepak Singh for ICTD at IIT Delhi (2026). This archive is intended to help future students understand one project’s progression, methods, and implementation. It is a student resource, not an official course website or a complete syllabus. Follow your current instructor’s assignment and collaboration rules.
 
+## What to expect from the course
+
+Based on the 2026 offering, ICTD is heavily presentation-oriented: almost every activity involves presenting your work and discussing it in class. Expect to explain the problem you are addressing, defend your methodological choices, show progress, and respond to feedback throughout the semester. The stage presentations in this archive show how one project developed over time; the paper presentation and devil’s advocate slides illustrate the research-paper activities.
+
+The **position paper is the submitted assignment**. It sets out the problem you intend to solve during the semester, why that problem matters, and your proposed direction. It is tied to your semester project. Here, that problem concerns rural and last-mile connectivity and whether critical digital public services remain usable under poor network conditions.
+
+For future students, prepare for repeated presentations and revisions as well as implementation and the final report. Use these materials as examples of the process, and confirm the current requirements with the instructor because the format may change between offerings.
+
 ## Start here
 
 The project **How Poor Can the Network Be Before Digital Government Stops Working?** studies how constrained connectivity affects access to digital public services in India. It combines M-Lab network measurements with controlled browser and Android workflow experiments.
@@ -15,8 +23,8 @@ The project **How Poor Can the Network Be Before Digital Government Stops Workin
 
 | Material | Description |
 | --- | --- |
-| [Position paper](materials/assignment/position-paper.pdf) | Project motivation and research position |
-| [Devil’s advocate](materials/presentations/devils-advocate.pdf) | Critique of prompt-to-SQL injection research and defenses |
+| [Position paper](materials/assignment/position-paper.pdf) | Submitted assignment defining the problem to address over the semester |
+| [Devil’s advocate](materials/presentations/devils-advocate.pdf) | Presentation critiquing prompt-to-SQL injection research and defenses |
 | [Mahimahi paper presentation](materials/presentations/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
 | [Stage I](materials/project/presentations/stage-1.pdf) | Initial project presentation |
 | [Stage II](materials/project/presentations/stage-2.pdf) | Intermediate project presentation |
