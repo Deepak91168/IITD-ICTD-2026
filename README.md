@@ -16,8 +16,8 @@ The project **How Poor Can the Network Be Before Digital Government Stops Workin
 | Material | Description |
 | --- | --- |
 | [Position paper](materials/project/reports/position-paper.pdf) | Project motivation and research position |
-| [Devil’s advocate](materials/paper-assignments/devils-advocate.pdf) | Critique of prompt-to-SQL injection research and defenses |
-| [Mahimahi paper presentation](materials/paper-assignments/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
+| [Devil’s advocate](materials/paper-discussions/devils-advocate.pdf) | Critique of prompt-to-SQL injection research and defenses |
+| [Mahimahi paper presentation](materials/paper-discussions/mahimahi-paper-presentation.pdf) | Presentation on accurate HTTP record and replay |
 | [Stage I](materials/project/presentations/stage-1.pdf) | Initial project presentation |
 | [Stage II](materials/project/presentations/stage-2.pdf) | Intermediate project presentation |
 | [Stage III](materials/project/presentations/stage-3.pdf) | Later project presentation |
@@ -39,7 +39,7 @@ IITD-ICTD-2026/
 ├── docs/
 │   └── COURSE_EVALUATION.md       Component scores and project feedback
 ├── materials/
-│   ├── paper-assignments/        Paper presentation and critique
+│   ├── paper-discussions/        Paper presentation and critique
 │   └── project/
 │       ├── presentations/        Stage 1–3 and final slides
 │       └── reports/              Position paper and final project report
