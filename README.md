@@ -1,20 +1,12 @@
 # ICTD 2026 · Deepak Singh’s submissions
 
-My submissions for ICTD at IIT Delhi (2026): the position paper, presentations, final project report, and supporting analysis and code. Shared to help future students follow the development of my last-mile connectivity project.
+This repository collects my submissions and supporting project work for ICTD at IIT Delhi (2026): the position paper, presentations, final report, and M-Lab analysis.
 
-For **official course materials**, visit the [ICTD 2026 course website](https://act4d.iitd.ac.in/ictd-2026/index.html). This repository contains my own submissions and project work. Follow the instructor’s current assignment and collaboration requirements.
+For the course description, teaching materials, and requirements, refer to the [official ICTD 2026 website](https://act4d.iitd.ac.in/ictd-2026/index.html).
 
-## What to expect from the course
+## Project overview
 
-Based on the 2026 offering, ICTD is heavily presentation-oriented: almost every activity involves presenting your work and discussing it in class. Expect to explain the problem you are addressing, defend your methodological choices, show progress, and respond to feedback throughout the semester. The stage presentations in this archive show how one project developed over time; the paper presentation and devil’s advocate slides illustrate the research-paper activities.
-
-The **position paper is the submitted assignment**. It sets out the problem you intend to solve during the semester, why that problem matters, and your proposed direction. It is tied to your semester project. Here, that problem concerns rural and last-mile connectivity and whether critical digital public services remain usable under poor network conditions.
-
-For future students, prepare for repeated presentations and revisions as well as implementation and the final report. Use my submissions as examples of the process, and confirm the current requirements with the instructor because the format may change between offerings.
-
-## Start here
-
-The project **How Poor Can the Network Be Before Digital Government Stops Working?** studies how constrained connectivity affects access to digital public services in India. It combines M-Lab network measurements with controlled browser and Android workflow experiments.
+The project **How Poor Can the Network Be Before Digital Government Stops Working?** studies how constrained connectivity affects access to digital public services in India. It combines M-Lab network measurements with controlled browser and Android workflow experiments. My position paper sets out the semester project’s problem and motivation; the stage presentations, final presentation, and report document its development.
 
 1. Read [Stage I](submissions/project/presentations/stage-1.pdf), [Stage II](submissions/project/presentations/stage-2.pdf), and [Stage III](submissions/project/presentations/stage-3.pdf) to follow the project’s development.
 2. Read the [final report](submissions/project/reports/final-report.pdf) and [final presentation](submissions/project/presentations/final-presentation.pdf) for the final study and its interpretation.
@@ -34,11 +26,9 @@ The project **How Poor Can the Network Be Before Digital Government Stops Workin
 | [Final presentation](submissions/project/presentations/final-presentation.pdf) | Final project slides |
 | [Final report](submissions/project/reports/final-report.pdf) | Full project report |
 
-## Course components and evaluation
+## My evaluation and project feedback
 
-The 2026 assessment included problem discovery, methodology, implementation, final presentation and report, a paper presentation, a devil’s advocate critique, attendance, and paper reviewing. See the [component scores, final-part rubric, and verbatim project feedback](docs/COURSE_EVALUATION.md) for Deepak’s last-mile connectivity project only.
-
-The final-part evaluation recorded **60 points across six criteria**. The instructor praised the effort and careful reworking, while recommending more focus on predictive modeling, feature aggregation, usable data retention, and the practical definition of application failure. Component maxima and the overall grading formula are not fully available, so no assumed course percentage is presented.
+The [evaluation record](docs/COURSE_EVALUATION.md) contains my component scores, the final-project rubric breakdown, and the instructor’s feedback reproduced verbatim. The feedback discusses research priorities, the definition of application failure, predictive modeling, and data retention. It is included as context for reflecting on this project.
 
 ## Repository layout
 
@@ -61,7 +51,7 @@ IITD-ICTD-2026/
     └── mlab_data/README.md        Public sources and input layout
 ```
 
-The local `gov-portal-network-study/` checkout is excluded here because its code is published independently. Clone it separately when needed:
+The portal experiment implementation is maintained in its own repository. To obtain both repositories:
 
 ```bash
 git clone https://github.com/Deepak91168/IITD-ICTD-2026.git

@@ -6,7 +6,7 @@ These are historical 2026 results, not a promise of the assessment structure for
 
 ## Individual component breakdown
 
-The following scores are transcribed from the individual-marks email. The email does not give a complete set of maximum marks or a normalization formula. In particular, methodology **11** is the awarded score; assuming a maximum of 15 would be speculation. Unknown maxima are left unconfirmed rather than used to calculate a course percentage or grade.
+The following scores are transcribed from the individual-marks email. The email does not give a complete set of maximum marks or a normalization formula. Scores are recorded as awarded, without inferring maximum marks or an overall percentage.
 
 | Component (email label) | Awarded score | Related material |
 | --- | ---: | --- |
