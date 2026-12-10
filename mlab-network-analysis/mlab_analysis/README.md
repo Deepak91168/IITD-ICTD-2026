@@ -26,7 +26,7 @@ neither is the "official" answer.
 
 ## Setup
 
-From the repository root, create the environment:
+From `mlab-network-analysis/` (the analysis project root), create the environment:
 
 ```bash
 python3 -m venv .venv
