@@ -24,12 +24,19 @@ The project **How Poor Can the Network Be Before Digital Government Stops Workin
 | [Final presentation](Final%20Presentation.pdf) | Final project slides |
 | [Final report](Final_Project_Report.pdf) | Full project report |
 
+## Course components and evaluation
+
+The 2026 assessment included problem discovery, methodology, implementation, final presentation and report, a paper presentation, a devil’s advocate critique, attendance, and paper reviewing. See the [component scores, final-part rubric, and verbatim project feedback](docs/COURSE_EVALUATION.md) for Deepak’s last-mile connectivity project only.
+
+The final-part evaluation recorded **60 points across six criteria**. The instructor praised the effort and careful reworking, while recommending more focus on predictive modeling, feature aggregation, usable data retention, and the practical definition of application failure. Component maxima and the overall grading formula are not fully available, so no assumed course percentage is presented.
+
 ## Repository layout
 
 ```text
 ICTD-2026/
 ├── README.md
 ├── CONTRIBUTING.md
+├── docs/COURSE_EVALUATION.md  Own component scores and instructor feedback
 ├── *.pdf                     Course submissions and project presentations
 └── dataset/                  M-Lab analysis project
     ├── README.md
